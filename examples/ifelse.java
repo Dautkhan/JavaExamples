@@ -1,3 +1,4 @@
+package examples;
 public class ifelse {
     // Create a checkAge() method with an integer variable called age
     static void checkAge(int age){

@@ -1,3 +1,4 @@
+package examples;
 public class parametr {
     static void myMethod(String fname){
         System.out.println(fname + " " + "KK");

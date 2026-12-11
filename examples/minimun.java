@@ -1,3 +1,4 @@
+package examples;
 import java.util.ArrayList;
 public class minimun {
     public static void main(String[] args) {

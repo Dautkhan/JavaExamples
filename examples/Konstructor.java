@@ -1,3 +1,4 @@
+package examples;
 public class Konstructor{
     int modelYear;
     String modelName;

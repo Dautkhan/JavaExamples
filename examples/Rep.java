@@ -1,3 +1,4 @@
+package examples;
 public class Rep {
     int agelion;
     String namelion;

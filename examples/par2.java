@@ -1,3 +1,4 @@
+package examples;
 // multiple Parametrs
 public class par2 {
     static void myMethod(String fname,int age){

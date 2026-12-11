@@ -1,3 +1,4 @@
+package examples;
 public class DS {
     public void fullThrottle() { 
         System.out.println("Toyota Camry 80");

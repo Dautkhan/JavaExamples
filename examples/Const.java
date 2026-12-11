@@ -1,3 +1,4 @@
+package examples;
 // Vreate a Class Const
 public class Const {
     int x; // create a class attribute
